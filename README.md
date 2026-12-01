@@ -62,6 +62,8 @@ Muse akan menanyakan ini juga:
 - Beberapa jalur pembuatan video memakai layanan luar seperti CapCut untuk animasi dan ElevenLabs untuk suara
 - Siapkan akun dan kreditnya kalau Muse bilang jalur itu yang dipakai
 - Muse akan mengecek dulu kebutuhan kreditnya sebelum mulai, supaya tidak berhenti di tengah
+- Kalau belum login, Muse bisa langsung menyiapkan koneksinya di chat: untuk ElevenLabs, Muse menampilkan link Connect ElevenLabs; untuk CapCut, Muse membuka CapCut di browser dan menampilkan kartu aman untuk login
+- Langkah login terakhir tetap dilakukan sendiri oleh pemilik akun. Muse tidak login memakai password orang lain dan tidak meminta password lewat chat
 
 ## Template siap isi
 
