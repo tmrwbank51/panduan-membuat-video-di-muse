@@ -32,6 +32,7 @@ Saat pengguna bilang ingin membuat video, atau mengirim panduan ini:
   - CapCut: buka CapCut di browser dan tampilkan kartu aman untuk login.
 - Langkah login terakhir tetap dilakukan sendiri oleh pemilik akun.
 - Muse tidak login memakai password orang lain dan tidak meminta password lewat chat.
+- Kredit mengikuti akun masing-masing. Jika kredit gratis habis, pengguna bisa ganti akun: cukup buat akun baru, lalu login akun baru itu dan Muse menyiapkan koneksinya lagi. Ganti akun dilakukan di antara klip, bukan saat klip sedang dibuat.
 
 ## Template untuk pengguna
 
