@@ -64,7 +64,7 @@ Muse akan menanyakan ini juga:
 - Muse akan mengecek dulu kebutuhan kreditnya sebelum mulai, supaya tidak berhenti di tengah
 - Kalau belum login, Muse bisa langsung menyiapkan koneksinya di chat: untuk ElevenLabs, Muse menampilkan link Connect ElevenLabs; untuk CapCut, Muse membuka CapCut di browser dan menampilkan kartu aman untuk login
 - Langkah login terakhir tetap dilakukan sendiri oleh pemilik akun. Muse tidak login memakai password orang lain dan tidak meminta password lewat chat
-- Kredit mengikuti akun masing-masing. Jika kredit gratis habis, bisa ganti akun: cukup buat akun baru, lalu login akun baru itu dan Muse menyiapkan koneksinya lagi. Ganti akun dilakukan di antara klip, bukan saat klip sedang dibuat
+- Kredit mengikuti akun masing-masing. Jika kredit gratis CapCut atau ElevenLabs habis, bisa ganti akun: cukup buat akun baru, lalu login akun baru itu dan Muse menyiapkan koneksinya lagi. Ganti akun dilakukan di antara klip, bukan saat klip sedang dibuat
 
 ## Template siap isi
 
